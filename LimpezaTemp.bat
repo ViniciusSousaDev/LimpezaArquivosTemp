@@ -1,8 +1,8 @@
 @echo off
-echo Limpando temporarios...
+echo Limpando...
 
 del /s /q %temp%\*
 del /s /q C:\Windows\Temp\*
 
-echo Limpeza finalizada.
+echo Limpeza feita.
 pause
